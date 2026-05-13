@@ -1,0 +1,14 @@
+# Exclude build artifacts
+build/
+app/build/
+.gradle/
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# But KEEP temporary files like logs and local properties as requested
+# (These are usually ignored, but we will not add them to this ignore list)

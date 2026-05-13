@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "266524755440",
+    "project_id": "hastakalashop",
+    "storage_bucket": "hastakalashop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266524755440:android:07870d15ee5fdefdd28935",
+        "android_client_info": {
+          "package_name": "com.hastakalashop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "266524755440-fdb4t7ukisc7i05s5enh6thpqbqrrl9l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hastakalashop",
+            "certificate_hash": "3c2efb12d2672603971b09ef940c1874102984fc"
+          }
+        },
+        {
+          "client_id": "266524755440-2bn39s6l1jbesnb8fr7ejqa4sbatn7pf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6U2FXDI_QxOTw0l2PjpB70FtAc5Lsy-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "266524755440-2bn39s6l1jbesnb8fr7ejqa4sbatn7pf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
